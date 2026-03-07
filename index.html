@@ -7,5 +7,40 @@
 </head>
 <body>
     <h1>Hello, I am Astrophel the Catronaut</h1>
+
+
+<form
+    action="https://formspree.io/f/mgooonna"
+    method="POST"
+>
+    <!-- Hidden Fields -->
+    <input type="hidden" name="Property Name" value="" />
+    <input type="hidden" name="Property URL" value="" />
+
+    <div class="contact_inputContainer">
+        <label for="Name" class="unit_label">Name:</label>
+        <input type="text" name="Name" class="unit_inputText"/>
+    </div>
+
+    <div class="contact_inputContainer">
+        <label for="Email" class="unit_label">Email:</label>
+        <input type="email" name="Email" class="unit_inputText"/>
+    </div>
+
+    <div class="contact_inputContainer">
+        <label for="Contact Number" class="unit_label">Contact Number:</label>
+        <input type="tel" name="Contact Number" class="unit_inputText"/>
+    </div>
+
+    <div class="contact_inputContainer">
+        <label for="Message" class="unit_label">Message:</label>
+        <textarea name="Message" class="unit_inputText_area" rows="6"></textarea>
+    </div>
+
+    <div>
+        <button type="submit" class="mainButton_Red submit">Submit</button>
+    </div>
+</form>
+    
 </body>
 </html>
